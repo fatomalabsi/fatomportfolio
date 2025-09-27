@@ -19,53 +19,37 @@
             <a href="blog.html">Blog</a>
         </nav>
         <button id="toggleMode">🌙</button>
-
     </header>
 
     <div class="container">
         <h1>About Me</h1>
-      <p>I am Fatom, a designer and developer of websites that are passionate about technology and creativity. I love working on new projects and learning modern technologies, as well as Arabic calligraphy. I aspire to travel to study well.Here you will learn about my skills and experiences in detail.</p>
-              <!-- Interests Section -->
-        <section class="interests">
-          <h2>My Interests</h2>
-          <div class="buttons">
-            <button data-interest="programming">Programming</button>
-            <button data-interest="photography">Photography</button>
-            <button data-interest="reading">Reading</button>
-            <button data-interest="travel">Travel</button>
-            <button data-interest="calligraphy">Calligraphy</button>
-          </div>
-          <p id="interest-description">Click on an interest to learn more about it.</p>
-        </section>
+        <p>
+            I am Fatom, a designer and developer of websites that are passionate about technology and creativity.
+            I love working on new projects and learning modern technologies, as well as Arabic calligraphy.
+            I aspire to travel to study well. Here you will learn about my skills and experiences in detail.
+        </p>
 
+        <!-- Interests Section -->
+        <section class="interests">
+            <h2>My Interests</h2>
+            <div class="buttons">
+                <button data-interest="programming">Programming</button>
+                <button data-interest="photography">Photography</button>
+                <button data-interest="reading">Reading</button>
+                <button data-interest="travel">Travel</button>
+                <button data-interest="calligraphy">Calligraphy</button>
+            </div>
+            <p id="interest-description">Click on an interest to learn more about it.</p>
+        </section>
     </div>
 
     <footer>
         <p>جميع الحقوق محفوظة &copy; 2025</p>
     </footer>
-    <!--<script>
-  const buttons = document.querySelectorAll(".interests button");
-  const description = document.getElementById("interest-description");
 
-  const texts = {
-    programming: "Programming allows me to solve problems creatively and bring ideas to life through code. I enjoy building websites, apps, and exploring new technologies.",
-    photography: "Photography is a way to capture unique perspectives and moments. I love experimenting with light and colors to tell visual stories.",
-    reading: "Reading inspires me and expands my knowledge. I enjoy books about technology, design, and personal growth.",
-    travel: "Traveling gives me the chance to discover new cultures and meet new people. Each journey enriches my creativity and broadens my horizons.",
-    calligraphy: "Calligraphy connects me to art and tradition. Writing beautiful letters is both calming and expressive."
-  };
+    <!-- زر العودة للأعلى -->
+    <button id="topButton" style="display:none;position:fixed;bottom:20px;right:20px;z-index:1000;">⬆️</button>
 
-  buttons.forEach(button => {
-    button.addEventListener("click", () => {
-      buttons.forEach(btn => btn.classList.remove("active"));
-      button.classList.add("active");
-      const interest = button.getAttribute("data-interest");
-      description.textContent = texts[interest];
-    });
-  });
-</script>-->
-<script src="script.js"></script>
-
-
+    <script src="script.js"></script>
 </body>
 </html>
